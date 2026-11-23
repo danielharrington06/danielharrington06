@@ -7,7 +7,7 @@ Welcome to my GitHub profile. I’m a software engineer with a strong interest i
 
 - **Undergraduate Student at UCL**, currently pursuing a BSc in Computer Science
 - Experienced with **Python**, **C++**, **C**, **C#**, and **Java**.
-- I'm currently working on an **a Wi-Fi based fall detection system**, in a project with Intel.
+- I'm currently working on an **a Wi-Fi based fall detection system**, for a project with Intel.
 
 Across my studies and personal work, I’ve worked on several projects, including:
 - A GPU Accelerated [**Emergency Response Simulation**](https://github.com/danielharrington06/emergency-response-simulation) written in C++ with the Metal API, benchmarked against the CPU routing implementations to investigate the performance benefits of GPU parallelisation
