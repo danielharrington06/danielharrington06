@@ -9,8 +9,6 @@ Welcome to my GitHub profile. I’m a software engineer with a strong interest i
 - Experienced with **Python**, **C++**, **C**, **C#**, and **Java**.
 - I'm currently working on an **a Wi-Fi based fall detection system**, for a project with Intel.
 
----
-
 ## Contact
 
 - **LinkedIn:** [Daniel Harrington](https://www.linkedin.com/in/daniel-p-harrington/)
